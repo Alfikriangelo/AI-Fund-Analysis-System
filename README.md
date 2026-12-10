@@ -2,7 +2,7 @@
 
 A comprehensive system for extracting, analyzing, and visualizing private equity fund performance from PDF reports.
 
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/alfikriangelo/ai-fund-analysis-system?utm_source=readme&utm_medium=badge)
+[![Architecture diagram of alfikriangelo/ai-fund-analysis-system](https://gitdiagram.com/alfikriangelo/ai-fund-analysis-system/diagram.png)](https://gitdiagram.com/alfikriangelo/ai-fund-analysis-system?utm_source=readme&utm_medium=picture)
 
 ## 📸 Screenshots
 Create new Fund
